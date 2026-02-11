@@ -53,10 +53,25 @@ _docker image rm hello-world_
 ### 2.1. Interagir avec un container
 
 1. A quoi servent les options ```i``` et ```t```dans la commande ci-dessus? 
+
+_i : Permet de garder l’entrée standard ouverte pour pouvoir interagir avec le container.
+
+Alloue un terminal virtuel._
+
 2. Chaque container Docker est destiné à exécuter une commande unique.  Quelle est-elle dans ce cas-ci? 
+
+_bash_
+
 3. Dans le container, quels sont les processus présents?  Et leurs PIDs? 
+
+_Root PID(1) et root PID(9)_
 4. Avec quel utilisateur êtes-vous loggé? 
+
+_root_
+
 5. Votre container a-t'il accès à Internet?  Qui est son résolveur? 
+
+_J'ai fait un apt update pour voir si la maj se lançait et que j'avais bien accès au wifi --> oui. Puis j'ai tapé la commande cat /etc/resolv.conf pour voir qui était mon résolveur --> nameserver 192.168.213.2_
 
 ### 2.2. Inspecter un container
 
