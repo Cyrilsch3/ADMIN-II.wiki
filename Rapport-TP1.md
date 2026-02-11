@@ -9,6 +9,9 @@ Date de réalisation : ....................................
 
 Pouvez-vous expliquer avec vos mots ce qui s'est passé suite à l'exécution de cette commande? 
 
+_Docker à généré une image "hello-world". 
+Cela permet de vérifier si docker est correctement installé sur mon pc _
+
 ### 1.2.  Observer un container
 
 
