@@ -77,7 +77,14 @@ _J'ai fait un apt update pour voir si la maj se lançait et que j'avais bien acc
 
 
 1. Chaque container dispose d'une interface réseau.  Quelle est l'adresse **IP** de l'interface de votre container? 
+
+_J'ai lancé l'image "bash" puis fait un docker inspect <IDduBash> dans un autre terminal. J'ai obtenu :_
+
+<img width="266" height="24" alt="image" src="https://github.com/user-attachments/assets/7f19b491-f225-40ac-a73d-c02a84f92fa4" />
+
 2.  Votre container a-t'il des **ports** ouverts?  
+
+_Aucun_
 
 
 ### 2.3. Faire tourner un service dans un container
