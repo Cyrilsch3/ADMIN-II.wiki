@@ -17,17 +17,23 @@ Cela permet de vérifier si docker est correctement installé sur mon pc_
 
 Retrouvez les informations suivantes sur le container lancé précédemment : 
 1. Quel est son identifiant ? 
+_49e6191ccb4b_
 2. Quel est son nom ? 
+_great_wu_
 3. Quel est son état ? 
+_Exited (0) 8 minutes ago_
 4. Quel est le nom de son image?  Avez-vous vu au point 1.1. d''où cette image provenait?  
+_Il est écrit qu'elle vient du Docker Hub_
 5. Quelle commande le container a-t-il exécuté? 
 6. Si vous avez installer Docker Desktop, pouvez-vous retrouver ces mêmes informations dans l'interface graphique? 
-
+_Oui_
 ### 1.3. Les images 
 
 1. Quelles informations voyez-vous?  Quel est le lien avec ce que vous avez observé auparavant? 
+_On y voit le repository, le tag, l'identifiant de l'image, la date de création et la taille de l'image. C'est un peu similaire à la commande précédente mais on n'y voit pas le nom de la commande et le port ni le statut._
 2. Comparez l'output de cette commande avec la vue correspondante de l'interface graphique.  
 3. Essayez de trouver la commande qui vous permettra de supprimer cette image.  C'est une bonne idée de ne pas conserver les images non utilisées sur votre système de fichiers : même avec la mutualisation de couches, elles prennent de l'espace sur le disque! 
+_docker image rm hello-world_
 
 ## 2. Utiliser un container
 
