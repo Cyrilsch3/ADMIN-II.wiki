@@ -9,7 +9,7 @@ Date de réalisation : ....................................
 
 Pouvez-vous expliquer avec vos mots ce qui s'est passé suite à l'exécution de cette commande? 
 
-_Docker à généré une image "hello-world".
+_Docker vérifié si l'image "hello-world" est déjà installée sur mon pc. Si pas, il la télécharge et à partir de celle-ci, il crée un container. Un message s'affiche disant que docker fonctionne correctement sur mon pc, puis une fois l'exécution terminée, le container s'arrête.
 Cela permet de vérifier si docker est correctement installé sur mon pc_
 
 ### 1.2.  Observer un container
