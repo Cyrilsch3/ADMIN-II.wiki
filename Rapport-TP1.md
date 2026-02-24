@@ -18,21 +18,26 @@ Cela permet de vérifier si docker est correctement installé sur mon pc_
 Retrouvez les informations suivantes sur le container lancé précédemment : 
 1. Quel est son identifiant ?
  
-_49e6191ccb4b_
+_d3596d9b7db1 _
 
 2. Quel est son nom ? 
 
-_great_wu_
+_sweet_roe_
 
 3. Quel est son état ? 
 
-_Exited (0) 8 minutes ago_
+_Exited (0) 2 minutes ago_
 
 4. Quel est le nom de son image?  Avez-vous vu au point 1.1. d''où cette image provenait?
   
+_Le nom de l'image est : hello-world_
+
 _Il est écrit qu'elle vient du Docker Hub_
 
 5. Quelle commande le container a-t-il exécuté? 
+
+_La commande exécutée par le container est /hello_
+
 6. Si vous avez installer Docker Desktop, pouvez-vous retrouver ces mêmes informations dans l'interface graphique?
  
 _Oui_
