@@ -56,7 +56,7 @@ _Même infos dans interface graphique_
 
 _D'abord, il faut supprimer le container avec la commande : docker rm <ID_CONTAINER>_
 
-_Ensuite on peut supprimer l'image avec la commande : docker rmi <nom_image>_
+_Ensuite on peut supprimer l'image avec la commande : docker rmi <NOM_IMAGE>_
 
 ## 2. Utiliser un container
 
@@ -64,9 +64,7 @@ _Ensuite on peut supprimer l'image avec la commande : docker rmi <nom_image>_
 
 1. A quoi servent les options ```i``` et ```t```dans la commande ci-dessus? 
 
-_i : Permet de garder l’entrée standard ouverte pour pouvoir interagir avec le container.
-
-Alloue un terminal virtuel._
+_i : Permet de garder l’entrée standard ouverte pour pouvoir interagir avec le container et t alloue un terminal virtuel ubuntu._
 
 2. Chaque container Docker est destiné à exécuter une commande unique.  Quelle est-elle dans ce cas-ci? 
 
