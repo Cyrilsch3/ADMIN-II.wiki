@@ -73,27 +73,33 @@ _bash_
 3. Dans le container, quels sont les processus présents?  Et leurs PIDs? 
 
 _Root PID(1) et root PID(9)_
+
+<img width="666" height="75" alt="image" src="https://github.com/user-attachments/assets/47ea6b90-9e9f-49f9-a6bd-d5541fb6fca2" />
+
 4. Avec quel utilisateur êtes-vous loggé? 
 
 _root_
 
 5. Votre container a-t'il accès à Internet?  Qui est son résolveur? 
 
-_J'ai fait un apt update pour voir si la maj se lançait et que j'avais bien accès au wifi --> oui. Puis j'ai tapé la commande cat /etc/resolv.conf pour voir qui était mon résolveur --> nameserver 192.168.213.2_
+_J'ai fait un apt update pour voir si la maj se lançait et que j'avais bien accès au wifi --> oui. Puis j'ai tapé la commande cat /etc/resolv.conf pour voir qui était mon résolveur --> nameserver 192.168.65.7_
+
+<img width="238" height="34" alt="image" src="https://github.com/user-attachments/assets/416fed3a-3831-4834-8fa3-02aacfa687d6" />
+
 
 ### 2.2. Inspecter un container
 
 
 1. Chaque container dispose d'une interface réseau.  Quelle est l'adresse **IP** de l'interface de votre container? 
 
-_J'ai lancé l'image "bash" puis fait un docker inspect <IDduBash> dans un autre terminal. J'ai obtenu :_
-
-<img width="266" height="24" alt="image" src="https://github.com/user-attachments/assets/7f19b491-f225-40ac-a73d-c02a84f92fa4" />
+_L'IP de l'interface de mon container est :_
+<img width="527" height="58" alt="image" src="https://github.com/user-attachments/assets/d19bdece-525a-4f1b-b798-18792d68901e" />
 
 2.  Votre container a-t'il des **ports** ouverts?  
 
 _Aucun_
 
+<img width="651" height="84" alt="image" src="https://github.com/user-attachments/assets/7a591c9d-600a-41ec-b92d-0311747c83f8" />
 
 ### 2.3. Faire tourner un service dans un container
 
@@ -101,6 +107,13 @@ _Aucun_
 
 - Qu'avez-vous observé au niveau des "ports" ?  Expliquez et illustrez votre réponse avec des screenshots. 
 
+_Grâce à al deuxième commande, mon serveur nginx tourne sur mon port 80 :_
+
+<img width="1071" height="79" alt="image" src="https://github.com/user-attachments/assets/fb9ba061-72b3-4291-b0e0-fdaa3f9c7c21" />
+
+_Quand je fais localhost dans mon navigateur, j'arrive bien sur la page d'accueil de nginx :_
+
+<img width="1815" height="301" alt="image" src="https://github.com/user-attachments/assets/2065eb5e-8e99-44f7-95b5-8681bbd40058" />
 
 ## 3. Construire des images
 
