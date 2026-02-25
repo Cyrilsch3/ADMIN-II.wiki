@@ -119,6 +119,7 @@ _Quand je fais localhost dans mon navigateur, j'arrive bien sur la page d'accuei
 
 ### 3.1. Figer un container 
 
+<img width="668" height="43" alt="image" src="https://github.com/user-attachments/assets/afc9f573-99b4-40e8-8e0b-12633591ee01" />
 
 ### 3.2. Créer une image sur base d'un Dockerfile
 
