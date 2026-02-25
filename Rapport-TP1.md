@@ -49,9 +49,14 @@ _Oui_
 _On y voit le repository, le tag, l'identifiant de l'image, la date de création et la taille de l'image. C'est un peu similaire à la commande précédente mais on n'y voit pas le nom de la commande et le port ni le statut._
 
 2. Comparez l'output de cette commande avec la vue correspondante de l'interface graphique.  
+
+_Même infos dans interface graphique_
+
 3. Essayez de trouver la commande qui vous permettra de supprimer cette image.  C'est une bonne idée de ne pas conserver les images non utilisées sur votre système de fichiers : même avec la mutualisation de couches, elles prennent de l'espace sur le disque! 
 
-_docker image rm hello-world_
+_D'abord, il faut supprimer le container avec la commande : docker rm <ID_CONTAINER>_
+
+_Ensuite on peut supprimer l'image avec la commande : docker rmi <nom_image>_
 
 ## 2. Utiliser un container
 
