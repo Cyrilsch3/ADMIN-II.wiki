@@ -14,6 +14,9 @@ Indiquez également soigneusement, pour chaque point, comment vous avez **valid�
 sudo apt update && sudo apt upgrade
 
 - [ ] Modifier le port d'écoute SSH par défaut.  
+
+<img width="180" height="72" alt="image" src="https://github.com/user-attachments/assets/a340a545-398c-451b-bd05-63eeda0644a7" />
+
 - [ ] Créer un utilisateur avec des droits restreints
 - [ ] Désactiver l'accès SSH de l'utilisateur ```root```
 - [ ] Configurer le pare-feu : Indiquez les règles choisies (et mettez les à jour au fur et à mesure du semestre)
