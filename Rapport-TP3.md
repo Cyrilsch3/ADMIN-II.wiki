@@ -15,7 +15,7 @@ sudo apt update && sudo apt upgrade
 
 - [ ] Modifier le port d'écoute SSH par défaut.  
 
-<img width="180" height="72" alt="image" src="https://github.com/user-attachments/assets/a340a545-398c-451b-bd05-63eeda0644a7" />
+<img width="178" height="84" alt="image" src="https://github.com/user-attachments/assets/93ba675e-faf1-4aa6-86ed-14050b88499a" />
 
 - [ ] Créer un utilisateur avec des droits restreints
 - [ ] Désactiver l'accès SSH de l'utilisateur ```root```
